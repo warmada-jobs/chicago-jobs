@@ -1,10 +1,10 @@
 # Chicago Jobs
 
-Open roles in Chicago: 102 roles at 42 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=chicago).** Last updated 2026-11-27.
+Open roles in Chicago: 100 roles at 40 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=chicago).** Last updated 2026-11-28.
 
-All 102 are listed below. Browse the newest on [warmada.com/jobs/chicago](https://warmada.com/jobs/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago).
+All 100 are listed below. Browse the newest on [warmada.com/jobs/chicago](https://warmada.com/jobs/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago).
 
-**By role:** Software Engineering (4) · Hardware Engineering (3) · Data (3) · Product Management (5) · Marketing (6) · Sales (27) · Customer Success (7) · Operations (5) · Finance (7) · HR & Recruiting (2) · Other (33)
+**By role:** Software Engineering (4) · Hardware Engineering (3) · Data (3) · Product Management (5) · Marketing (6) · Sales (26) · Customer Success (7) · Operations (5) · Finance (7) · HR & Recruiting (2) · Other (32)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when its posting names Chicago. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -56,7 +56,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Stripe](https://warmada.com/companies/stripe?utm_source=github&utm_medium=list&utm_campaign=chicago) | Forward Deployed AI Accelerator, Marketing | Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada | Nov 20 | [Apply](https://stripe.com/jobs/search?gh_jid=8406140) · [Find the hiring manager](https://warmada.com/job/stripe-forward-deployed-ai-accelerator-marketing-62a0426b-778b-4151-beaf-1bfdd23af2cc?utm_source=github&utm_medium=list&utm_campaign=chicago) |
 | [Stripe](https://warmada.com/companies/stripe?utm_source=github&utm_medium=list&utm_campaign=chicago) | Marketing Strategy &amp; Operations Lead, Global Demand, Campaigns, Field Marketing | San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US | Nov 19 | [Apply](https://stripe.com/jobs/search?gh_jid=8384782) · [Find the hiring manager](https://warmada.com/job/stripe-marketing-strategy-and-operations-lead-global-demand-campaigns-field-mark-696f8db2-0044-425c-aa18-43a43edf27c4?utm_source=github&utm_medium=list&utm_campaign=chicago) |
 
-## Sales (27)
+## Sales (26)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -86,7 +86,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Toast](https://warmada.com/companies/toast?utm_source=github&utm_medium=list&utm_campaign=chicago) | Chicago, IL Strategic Cuisines Account Executive - Thai | Chicago, IL | Nov 17 | [Apply](https://careers.toasttab.com/jobs?gh_jid=8394627) · [Find the hiring manager](https://warmada.com/job/toast-chicago-il-strategic-cuisines-account-executive-thai-ee4e2fc8-a8bc-4b71-a8f8-128912bbc5b8?utm_source=github&utm_medium=list&utm_campaign=chicago) |
 | [Horizon3](https://warmada.com/companies/horizon3?utm_source=github&utm_medium=list&utm_campaign=chicago) | Director, Mid-Enterprise Sales, Chicago | Chicago, Illinois | Nov 16 | [Apply](https://jobs.ashbyhq.com/horizon3ai/a386f86a-4421-4892-babd-4d07765ca6e5) · [Find the hiring manager](https://warmada.com/job/horizon3-director-mid-enterprise-sales-chicago-371f2f0b-f738-40e9-8bb4-26dfe8090cd2?utm_source=github&utm_medium=list&utm_campaign=chicago) |
 | [Asana](https://warmada.com/companies/asana?utm_source=github&utm_medium=list&utm_campaign=chicago) | SMB Account Executive | Chicago | Nov 16 | [Apply](https://www.asana.com/jobs/apply/8357334?gh_jid=8357334) · [Find the hiring manager](https://warmada.com/job/asana-smb-account-executive-fd7f0e71-8e5c-42b6-88d7-3bc3771cd414?utm_source=github&utm_medium=list&utm_campaign=chicago) |
-| [Flexport](https://warmada.com/companies/flexport?utm_source=github&utm_medium=list&utm_campaign=chicago) | Sales Manager | Chicago, Illinois, United States | Nov 14 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8386969) · [Find the hiring manager](https://warmada.com/job/flexport-sales-manager-08c3f66e-8009-4a3c-a901-7aa82f7fdd37?utm_source=github&utm_medium=list&utm_campaign=chicago) |
 
 ## Customer Success (7)
 
@@ -104,9 +103,9 @@ A bad listing? Email hello@warmada.com with the link.
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Jerry.ai](https://warmada.com/companies/jerry-ai?utm_source=github&utm_medium=list&utm_campaign=chicago) | Senior Compliance Lead, Insurance Operations | Chicago, Illinois | Nov 27 | [Apply](https://jobs.ashbyhq.com/Jerry.ai/a2f58755-44a1-4eeb-b28f-dc2275037527) · [Find the hiring manager](https://warmada.com/job/jerry-ai-senior-compliance-lead-insurance-operations-e9d2677d-59ea-40df-93c5-4660b4c0f16f?utm_source=github&utm_medium=list&utm_campaign=chicago) |
 | [OpenGov](https://warmada.com/companies/opengov?utm_source=github&utm_medium=list&utm_campaign=chicago) | Project Manager III (Enterprise Asset Management) | US \| Illinois \| Chicago | Nov 24 | [Apply](https://jobs.ashbyhq.com/opengov/0de23434-2400-449f-9e6e-d0db05a89e14) · [Find the hiring manager](https://warmada.com/job/opengov-project-manager-iii-enterprise-asset-management-ab42015f-e249-4c3f-b964-8f889ce7f6fd?utm_source=github&utm_medium=list&utm_campaign=chicago) |
 | [Chime](https://warmada.com/companies/chime?utm_source=github&utm_medium=list&utm_campaign=chicago) | Program Manager, OMX SOTO | Chicago, IL, USA | Nov 23 | [Apply](https://boards.greenhouse.io/chime/jobs/8958818002?gh_jid=8958818002) · [Find the hiring manager](https://warmada.com/job/chime-program-manager-omx-soto-3df0d99e-49f7-4205-b9aa-c6c8e4ab5f42?utm_source=github&utm_medium=list&utm_campaign=chicago) |
-| [Jerry.ai](https://warmada.com/companies/jerry-ai?utm_source=github&utm_medium=list&utm_campaign=chicago) | Senior Compliance Lead, Insurance Operations | Chicago, Illinois | Nov 19 | [Apply](https://jobs.ashbyhq.com/Jerry.ai/a1f6bb0a-6009-4965-84ff-6b243a59a60d) · [Find the hiring manager](https://warmada.com/job/jerry-ai-senior-compliance-lead-insurance-operations-d5906cb0-5007-425a-9384-bbd13d6048f0?utm_source=github&utm_medium=list&utm_campaign=chicago) |
 | [Horizon3](https://warmada.com/companies/horizon3?utm_source=github&utm_medium=list&utm_campaign=chicago) | Senior Sales Enablement Operations Manager | Chicago, Illinois | Nov 18 | [Apply](https://jobs.ashbyhq.com/horizon3ai/8c0c5f3e-da1a-442e-99c1-a84ef8c48ef4) · [Find the hiring manager](https://warmada.com/job/horizon3-senior-sales-enablement-operations-manager-8ad4f40f-0fe0-4d3a-8c07-8800b6b72e0a?utm_source=github&utm_medium=list&utm_campaign=chicago) |
 | Culture Amp | Lead Legal Operations Specialist | Chicago | Nov 17 | [Apply](https://job-boards.greenhouse.io/cultureamp/jobs/8394839) · [Find the hiring manager](https://warmada.com/job/culture-amp-lead-legal-operations-specialist-4224bad1-97fb-41ff-9192-9b4e0ff69896?utm_source=github&utm_medium=list&utm_campaign=chicago) |
 
@@ -129,7 +128,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Chime](https://warmada.com/companies/chime?utm_source=github&utm_medium=list&utm_campaign=chicago) | Lead Technical Recruiter | Chicago, IL, USA | Nov 23 | [Apply](https://boards.greenhouse.io/chime/jobs/8958893002?gh_jid=8958893002) · [Find the hiring manager](https://warmada.com/job/chime-lead-technical-recruiter-bfa6efe9-f876-41ef-9d7c-1505c3c92954?utm_source=github&utm_medium=list&utm_campaign=chicago) |
 | [Robinhood](https://warmada.com/companies/robinhood?utm_source=github&utm_medium=list&utm_campaign=chicago) | Executive Sourcer | Chicago, IL; Menlo Park, CA; New York, NY | Nov 19 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8394397?t=gh_src=&gh_jid=8394397) · [Find the hiring manager](https://warmada.com/job/robinhood-executive-sourcer-ac114bd9-9a17-45a9-b548-0ed2be83a53e?utm_source=github&utm_medium=list&utm_campaign=chicago) |
 
-## Other (33)
+## Other (32)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -165,4 +164,3 @@ A bad listing? Email hello@warmada.com with the link.
 | [DLR Group](https://warmada.com/companies/dlr-group?utm_source=github&utm_medium=list&utm_campaign=chicago) | Mechanical Design Leader - Mission Critical | Austin, Texas, United States; Chicago, Illinois, United States; Cleveland, Ohio, United States; Dallas, Texas, United States; Denver, Colorado, United States; Houston, Texas, United States; Los Angeles, California, United States; Minneapolis, Minnesota, United States; Orlando, Florida, United States; Overland Park, Kansas, United States; Phoenix, Arizona, United States; Portland, Oregon, United States; San Diego, California, United States; San Francisco, California, United States; Seattle, Washington, United States; Washington, D.C. | Nov 16 | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5483215008) · [Find the hiring manager](https://warmada.com/job/dlr-group-mechanical-design-leader-mission-critical-44ab3efd-49c8-4a7d-a919-30f44767e78d?utm_source=github&utm_medium=list&utm_campaign=chicago) |
 | [WPP Media](https://warmada.com/companies/wpp-media?utm_source=github&utm_medium=list&utm_campaign=chicago) | Senior Associate, Paid Search | Chicago, United States; New York, United States | Nov 16 | [Apply](https://job-boards.greenhouse.io/wppmedia/jobs/5238973008) · [Find the hiring manager](https://warmada.com/job/wpp-media-senior-associate-paid-search-6c81fac2-abbc-4688-b830-9d1aa6a2be1e?utm_source=github&utm_medium=list&utm_campaign=chicago) |
 | [Ripple](https://warmada.com/companies/ripple?utm_source=github&utm_medium=list&utm_campaign=chicago) | RFP Specialist (Americas) | Chicago, Illinois, United States | Nov 16 | [Apply](https://ripple.com/careers/all-jobs/job/8349630?gh_jid=8349630) · [Find the hiring manager](https://warmada.com/job/ripple-rfp-specialist-americas-1151b0f7-51d3-4c74-b314-dd80e6400b32?utm_source=github&utm_medium=list&utm_campaign=chicago) |
-| [Hudson River Trading](https://warmada.com/companies/hudson-river-trading?utm_source=github&utm_medium=list&utm_campaign=chicago) | Meteorologist | Chicago, Illinois, United States; London, United Kingdom; New York, NY, United States | Nov 13 | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8386216) · [Find the hiring manager](https://warmada.com/job/hudson-river-trading-meteorologist-3fce6d02-2edd-483c-820f-9363a5e7c845?utm_source=github&utm_medium=list&utm_campaign=chicago) |
