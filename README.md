@@ -1,6 +1,6 @@
 # Chicago Jobs
 
-Open roles in Chicago: 105 roles at 48 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=chicago).** Last updated 2026-12-05.
+Open roles in Chicago: 105 roles at 48 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=chicago).** Last updated 2026-12-06.
 
 All 105 are listed below. Browse the newest on [warmada.com/jobs/chicago](https://warmada.com/jobs/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago).
 
